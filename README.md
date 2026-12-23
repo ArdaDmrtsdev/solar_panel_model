@@ -8,7 +8,6 @@
   <img src="https://img.shields.io/badge/scikit--learn-1.7-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn">
   <img src="https://img.shields.io/badge/scikit--image-0.25-2C6E9E?style=for-the-badge&logo=python&logoColor=white" alt="scikit-image">
   <img src="https://img.shields.io/badge/joblib-Model%20Saving-4B8BBE?style=for-the-badge&logo=python&logoColor=white" alt="joblib">
-  <img src="https://img.shields.io/badge/PyTorch-CNN%20(next%20step)-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch">
 </p>
 
 # ☀️ Solar Panel Soiling Detection
