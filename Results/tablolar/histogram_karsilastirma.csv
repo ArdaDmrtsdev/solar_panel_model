@@ -1,0 +1,9 @@
+yontem,L_ort_train,L_ort_val,L_ort_yon,L_std_train,L_std_val,L_std_yon,yerel_std_train,yerel_std_val,yerel_std_yon,puan_train,puan_validation
+Hicbiri,0.635,0.597,Kirlide yüksek,0.636,0.681,Temizde yüksek,0.655,0.606,Kirlide yüksek,0.646,0.643
+CLAHE_1_8,0.626,0.603,Kirlide yüksek,0.513,0.637,Kirlide yüksek,0.711,0.593,Kirlide yüksek,0.612,0.615
+CLAHE_1_16,0.637,0.602,Kirlide yüksek,0.519,0.629,Kirlide yüksek,0.715,0.593,Kirlide yüksek,0.617,0.611
+CLAHE_2_8,0.634,0.604,Kirlide yüksek,0.62,0.611,Kirlide yüksek,0.724,0.579,Kirlide yüksek,0.672,0.595
+CLAHE_2_16,0.635,0.594,Kirlide yüksek,0.628,0.608,Kirlide yüksek,0.724,0.578,Kirlide yüksek,0.676,0.593
+equalizeHist,0.617,0.619,Temizde yüksek,0.55,0.606,Kirlide yüksek,0.717,0.562,Kirlide yüksek,0.633,0.584
+CLAHE_4_16,0.663,0.563,Kirlide yüksek,0.698,0.566,Kirlide yüksek,0.734,0.554,Kirlide yüksek,0.716,0.56
+CLAHE_4_8,0.658,0.571,Kirlide yüksek,0.678,0.565,Kirlide yüksek,0.732,0.538,Kirlide yüksek,0.705,0.551

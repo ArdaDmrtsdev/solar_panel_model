@@ -1,0 +1,5 @@
+kume,Clean,Dirty,Toplam
+train,156,185,341
+validation,28,33,61
+test,61,151,212
+Toplam,245,369,614

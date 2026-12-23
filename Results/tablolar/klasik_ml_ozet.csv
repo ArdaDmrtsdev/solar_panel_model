@@ -1,0 +1,21 @@
+set,model,parametre,Accuracy,Precision,Recall,F1,IoU,Clean Recall,Macro F1
+sadece_renk,SVM,"rbf, C=10, gamma=0.01",0.738,0.774,0.727,0.75,0.6,0.75,0.737
+sadece_renk,k-NN,k=3,0.738,0.73,0.818,0.771,0.628,0.643,0.732
+tum_renk,SVM,"linear, C=0.1",0.721,0.808,0.636,0.712,0.553,0.821,0.721
+tum_renk,Random Forest,"n=300, max_depth=5",0.705,0.742,0.697,0.719,0.561,0.714,0.704
+sadece_renk,Random Forest,"n=100, max_depth=5",0.689,0.733,0.667,0.698,0.537,0.714,0.688
+sadece_renk,Karar ağacı,max_depth=5,0.689,0.719,0.697,0.708,0.548,0.679,0.687
+renk_doku,SVM,"rbf, C=10, gamma=0.01",0.672,0.71,0.667,0.688,0.524,0.679,0.671
+hepsi,Random Forest,"n=100, max_depth=None",0.689,1.0,0.424,0.596,0.424,1.0,0.671
+hepsi,Karar ağacı,max_depth=7,0.656,0.7,0.636,0.667,0.5,0.679,0.655
+tum_renk,k-NN,k=3,0.656,0.676,0.697,0.687,0.523,0.607,0.652
+hepsi,k-NN,k=7,0.656,0.929,0.394,0.553,0.382,0.964,0.637
+renk_doku,Random Forest,"n=300, max_depth=10",0.656,1.0,0.364,0.533,0.364,1.0,0.63
+sadece_doku,Random Forest,"n=100, max_depth=10",0.656,1.0,0.364,0.533,0.364,1.0,0.63
+hepsi,SVM,"rbf, C=10, gamma=0.01",0.639,0.824,0.424,0.56,0.389,0.893,0.627
+sadece_doku,Karar ağacı,max_depth=5,0.639,0.923,0.364,0.522,0.353,0.964,0.616
+sadece_doku,SVM,"rbf, C=10, gamma=0.01",0.623,0.632,0.727,0.676,0.511,0.5,0.613
+renk_doku,k-NN,k=3,0.639,1.0,0.333,0.5,0.333,1.0,0.609
+renk_doku,Karar ağacı,max_depth=7,0.607,0.737,0.424,0.538,0.368,0.821,0.598
+sadece_doku,k-NN,k=3,0.623,0.917,0.333,0.489,0.324,0.964,0.595
+tum_renk,Karar ağacı,max_depth=None,0.574,0.64,0.485,0.552,0.381,0.679,0.573

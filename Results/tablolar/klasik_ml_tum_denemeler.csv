@@ -1,0 +1,136 @@
+set,model,parametre,Accuracy,Precision,Recall,F1,IoU,Clean Recall,Macro F1
+sadece_renk,k-NN,k=3,0.738,0.73,0.818,0.771,0.628,0.643,0.732
+sadece_renk,k-NN,k=5,0.689,0.694,0.758,0.725,0.568,0.607,0.683
+sadece_renk,k-NN,k=7,0.689,0.694,0.758,0.725,0.568,0.607,0.683
+sadece_renk,k-NN,k=9,0.672,0.686,0.727,0.706,0.545,0.607,0.668
+sadece_renk,k-NN,k=11,0.689,0.694,0.758,0.725,0.568,0.607,0.683
+sadece_renk,SVM,"linear, C=0.1",0.705,0.742,0.697,0.719,0.561,0.714,0.704
+sadece_renk,SVM,"linear, C=1",0.705,0.727,0.727,0.727,0.571,0.679,0.703
+sadece_renk,SVM,"linear, C=10",0.721,0.735,0.758,0.746,0.595,0.679,0.719
+sadece_renk,SVM,"rbf, C=0.1, gamma=scale",0.639,0.69,0.606,0.645,0.476,0.679,0.639
+sadece_renk,SVM,"rbf, C=0.1, gamma=0.01",0.623,0.679,0.576,0.623,0.452,0.679,0.623
+sadece_renk,SVM,"rbf, C=0.1, gamma=0.1",0.672,0.71,0.667,0.688,0.524,0.679,0.671
+sadece_renk,SVM,"rbf, C=1, gamma=scale",0.672,0.71,0.667,0.688,0.524,0.679,0.671
+sadece_renk,SVM,"rbf, C=1, gamma=0.01",0.607,0.667,0.545,0.6,0.429,0.679,0.606
+sadece_renk,SVM,"rbf, C=1, gamma=0.1",0.672,0.71,0.667,0.688,0.524,0.679,0.671
+sadece_renk,SVM,"rbf, C=10, gamma=scale",0.672,0.71,0.667,0.688,0.524,0.679,0.671
+sadece_renk,SVM,"rbf, C=10, gamma=0.01",0.738,0.774,0.727,0.75,0.6,0.75,0.737
+sadece_renk,SVM,"rbf, C=10, gamma=0.1",0.721,0.75,0.727,0.738,0.585,0.714,0.72
+sadece_renk,Karar ağacı,max_depth=3,0.672,0.741,0.606,0.667,0.5,0.75,0.672
+sadece_renk,Karar ağacı,max_depth=5,0.689,0.719,0.697,0.708,0.548,0.679,0.687
+sadece_renk,Karar ağacı,max_depth=7,0.656,0.714,0.606,0.656,0.488,0.714,0.656
+sadece_renk,Karar ağacı,max_depth=None,0.639,0.69,0.606,0.645,0.476,0.679,0.639
+sadece_renk,Random Forest,"n=100, max_depth=5",0.689,0.733,0.667,0.698,0.537,0.714,0.688
+sadece_renk,Random Forest,"n=100, max_depth=10",0.672,0.724,0.636,0.677,0.512,0.714,0.672
+sadece_renk,Random Forest,"n=100, max_depth=None",0.639,0.69,0.606,0.645,0.476,0.679,0.639
+sadece_renk,Random Forest,"n=300, max_depth=5",0.689,0.733,0.667,0.698,0.537,0.714,0.688
+sadece_renk,Random Forest,"n=300, max_depth=10",0.656,0.714,0.606,0.656,0.488,0.714,0.656
+sadece_renk,Random Forest,"n=300, max_depth=None",0.656,0.7,0.636,0.667,0.5,0.679,0.655
+tum_renk,k-NN,k=3,0.656,0.676,0.697,0.687,0.523,0.607,0.652
+tum_renk,k-NN,k=5,0.639,0.657,0.697,0.676,0.511,0.571,0.635
+tum_renk,k-NN,k=7,0.656,0.667,0.727,0.696,0.533,0.571,0.65
+tum_renk,k-NN,k=9,0.656,0.65,0.788,0.712,0.553,0.5,0.642
+tum_renk,k-NN,k=11,0.639,0.634,0.788,0.703,0.542,0.464,0.622
+tum_renk,SVM,"linear, C=0.1",0.721,0.808,0.636,0.712,0.553,0.821,0.721
+tum_renk,SVM,"linear, C=1",0.623,0.727,0.485,0.582,0.41,0.786,0.619
+tum_renk,SVM,"linear, C=10",0.607,0.696,0.485,0.571,0.4,0.75,0.604
+tum_renk,SVM,"rbf, C=0.1, gamma=scale",0.656,0.676,0.697,0.687,0.523,0.607,0.652
+tum_renk,SVM,"rbf, C=0.1, gamma=0.01",0.656,0.676,0.697,0.687,0.523,0.607,0.652
+tum_renk,SVM,"rbf, C=0.1, gamma=0.1",0.574,0.585,0.727,0.649,0.48,0.393,0.553
+tum_renk,SVM,"rbf, C=1, gamma=scale",0.672,0.697,0.697,0.697,0.535,0.643,0.67
+tum_renk,SVM,"rbf, C=1, gamma=0.01",0.689,0.706,0.727,0.716,0.558,0.643,0.685
+tum_renk,SVM,"rbf, C=1, gamma=0.1",0.639,0.677,0.636,0.656,0.488,0.643,0.638
+tum_renk,SVM,"rbf, C=10, gamma=scale",0.541,0.632,0.364,0.462,0.3,0.75,0.531
+tum_renk,SVM,"rbf, C=10, gamma=0.01",0.656,0.688,0.667,0.677,0.512,0.643,0.654
+tum_renk,SVM,"rbf, C=10, gamma=0.1",0.492,0.55,0.333,0.415,0.262,0.679,0.483
+tum_renk,Karar ağacı,max_depth=3,0.525,0.577,0.455,0.508,0.341,0.607,0.524
+tum_renk,Karar ağacı,max_depth=5,0.541,0.609,0.424,0.5,0.333,0.679,0.538
+tum_renk,Karar ağacı,max_depth=7,0.557,0.625,0.455,0.526,0.357,0.679,0.555
+tum_renk,Karar ağacı,max_depth=None,0.574,0.64,0.485,0.552,0.381,0.679,0.573
+tum_renk,Random Forest,"n=100, max_depth=5",0.689,0.719,0.697,0.708,0.548,0.679,0.687
+tum_renk,Random Forest,"n=100, max_depth=10",0.689,0.733,0.667,0.698,0.537,0.714,0.688
+tum_renk,Random Forest,"n=100, max_depth=None",0.672,0.724,0.636,0.677,0.512,0.714,0.672
+tum_renk,Random Forest,"n=300, max_depth=5",0.705,0.742,0.697,0.719,0.561,0.714,0.704
+tum_renk,Random Forest,"n=300, max_depth=10",0.656,0.714,0.606,0.656,0.488,0.714,0.656
+tum_renk,Random Forest,"n=300, max_depth=None",0.639,0.704,0.576,0.633,0.463,0.714,0.639
+sadece_doku,k-NN,k=3,0.623,0.917,0.333,0.489,0.324,0.964,0.595
+sadece_doku,k-NN,k=5,0.623,0.917,0.333,0.489,0.324,0.964,0.595
+sadece_doku,k-NN,k=7,0.623,0.917,0.333,0.489,0.324,0.964,0.595
+sadece_doku,k-NN,k=9,0.623,0.917,0.333,0.489,0.324,0.964,0.595
+sadece_doku,k-NN,k=11,0.623,0.917,0.333,0.489,0.324,0.964,0.595
+sadece_doku,SVM,"linear, C=0.1",0.623,1.0,0.303,0.465,0.303,1.0,0.587
+sadece_doku,SVM,"linear, C=1",0.623,0.917,0.333,0.489,0.324,0.964,0.595
+sadece_doku,SVM,"linear, C=10",0.607,0.846,0.333,0.478,0.314,0.929,0.581
+sadece_doku,SVM,"rbf, C=0.1, gamma=scale",0.623,1.0,0.303,0.465,0.303,1.0,0.587
+sadece_doku,SVM,"rbf, C=0.1, gamma=0.01",0.59,0.9,0.273,0.419,0.265,0.964,0.551
+sadece_doku,SVM,"rbf, C=0.1, gamma=0.1",0.607,1.0,0.273,0.429,0.273,1.0,0.564
+sadece_doku,SVM,"rbf, C=1, gamma=scale",0.623,0.917,0.333,0.489,0.324,0.964,0.595
+sadece_doku,SVM,"rbf, C=1, gamma=0.01",0.623,0.917,0.333,0.489,0.324,0.964,0.595
+sadece_doku,SVM,"rbf, C=1, gamma=0.1",0.623,0.917,0.333,0.489,0.324,0.964,0.595
+sadece_doku,SVM,"rbf, C=10, gamma=scale",0.574,0.667,0.424,0.519,0.35,0.75,0.568
+sadece_doku,SVM,"rbf, C=10, gamma=0.01",0.623,0.632,0.727,0.676,0.511,0.5,0.613
+sadece_doku,SVM,"rbf, C=10, gamma=0.1",0.623,0.778,0.424,0.549,0.378,0.857,0.613
+sadece_doku,Karar ağacı,max_depth=3,0.623,1.0,0.303,0.465,0.303,1.0,0.587
+sadece_doku,Karar ağacı,max_depth=5,0.639,0.923,0.364,0.522,0.353,0.964,0.616
+sadece_doku,Karar ağacı,max_depth=7,0.557,0.607,0.515,0.557,0.386,0.607,0.557
+sadece_doku,Karar ağacı,max_depth=None,0.557,0.607,0.515,0.557,0.386,0.607,0.557
+sadece_doku,Random Forest,"n=100, max_depth=5",0.623,1.0,0.303,0.465,0.303,1.0,0.587
+sadece_doku,Random Forest,"n=100, max_depth=10",0.656,1.0,0.364,0.533,0.364,1.0,0.63
+sadece_doku,Random Forest,"n=100, max_depth=None",0.656,1.0,0.364,0.533,0.364,1.0,0.63
+sadece_doku,Random Forest,"n=300, max_depth=5",0.623,1.0,0.303,0.465,0.303,1.0,0.587
+sadece_doku,Random Forest,"n=300, max_depth=10",0.656,1.0,0.364,0.533,0.364,1.0,0.63
+sadece_doku,Random Forest,"n=300, max_depth=None",0.656,1.0,0.364,0.533,0.364,1.0,0.63
+renk_doku,k-NN,k=3,0.639,1.0,0.333,0.5,0.333,1.0,0.609
+renk_doku,k-NN,k=5,0.639,1.0,0.333,0.5,0.333,1.0,0.609
+renk_doku,k-NN,k=7,0.639,1.0,0.333,0.5,0.333,1.0,0.609
+renk_doku,k-NN,k=9,0.639,1.0,0.333,0.5,0.333,1.0,0.609
+renk_doku,k-NN,k=11,0.623,1.0,0.303,0.465,0.303,1.0,0.587
+renk_doku,SVM,"linear, C=0.1",0.623,1.0,0.303,0.465,0.303,1.0,0.587
+renk_doku,SVM,"linear, C=1",0.639,1.0,0.333,0.5,0.333,1.0,0.609
+renk_doku,SVM,"linear, C=10",0.639,1.0,0.333,0.5,0.333,1.0,0.609
+renk_doku,SVM,"rbf, C=0.1, gamma=scale",0.623,1.0,0.303,0.465,0.303,1.0,0.587
+renk_doku,SVM,"rbf, C=0.1, gamma=0.01",0.623,1.0,0.303,0.465,0.303,1.0,0.587
+renk_doku,SVM,"rbf, C=0.1, gamma=0.1",0.59,1.0,0.242,0.39,0.242,1.0,0.541
+renk_doku,SVM,"rbf, C=1, gamma=scale",0.639,1.0,0.333,0.5,0.333,1.0,0.609
+renk_doku,SVM,"rbf, C=1, gamma=0.01",0.623,1.0,0.303,0.465,0.303,1.0,0.587
+renk_doku,SVM,"rbf, C=1, gamma=0.1",0.59,1.0,0.242,0.39,0.242,1.0,0.541
+renk_doku,SVM,"rbf, C=10, gamma=scale",0.639,1.0,0.333,0.5,0.333,1.0,0.609
+renk_doku,SVM,"rbf, C=10, gamma=0.01",0.672,0.71,0.667,0.688,0.524,0.679,0.671
+renk_doku,SVM,"rbf, C=10, gamma=0.1",0.574,1.0,0.212,0.35,0.212,1.0,0.516
+renk_doku,Karar ağacı,max_depth=3,0.607,1.0,0.273,0.429,0.273,1.0,0.564
+renk_doku,Karar ağacı,max_depth=5,0.508,0.667,0.182,0.286,0.167,0.893,0.455
+renk_doku,Karar ağacı,max_depth=7,0.607,0.737,0.424,0.538,0.368,0.821,0.598
+renk_doku,Karar ağacı,max_depth=None,0.607,0.737,0.424,0.538,0.368,0.821,0.598
+renk_doku,Random Forest,"n=100, max_depth=5",0.623,1.0,0.303,0.465,0.303,1.0,0.587
+renk_doku,Random Forest,"n=100, max_depth=10",0.639,1.0,0.333,0.5,0.333,1.0,0.609
+renk_doku,Random Forest,"n=100, max_depth=None",0.639,1.0,0.333,0.5,0.333,1.0,0.609
+renk_doku,Random Forest,"n=300, max_depth=5",0.623,1.0,0.303,0.465,0.303,1.0,0.587
+renk_doku,Random Forest,"n=300, max_depth=10",0.656,1.0,0.364,0.533,0.364,1.0,0.63
+renk_doku,Random Forest,"n=300, max_depth=None",0.656,1.0,0.364,0.533,0.364,1.0,0.63
+hepsi,k-NN,k=3,0.639,0.923,0.364,0.522,0.353,0.964,0.616
+hepsi,k-NN,k=5,0.623,0.917,0.333,0.489,0.324,0.964,0.595
+hepsi,k-NN,k=7,0.656,0.929,0.394,0.553,0.382,0.964,0.637
+hepsi,k-NN,k=9,0.639,0.867,0.394,0.542,0.371,0.929,0.622
+hepsi,k-NN,k=11,0.623,0.857,0.364,0.511,0.343,0.929,0.602
+hepsi,SVM,"linear, C=0.1",0.623,0.917,0.333,0.489,0.324,0.964,0.595
+hepsi,SVM,"linear, C=1",0.639,1.0,0.333,0.5,0.333,1.0,0.609
+hepsi,SVM,"linear, C=10",0.623,0.857,0.364,0.511,0.343,0.929,0.602
+hepsi,SVM,"rbf, C=0.1, gamma=scale",0.623,1.0,0.303,0.465,0.303,1.0,0.587
+hepsi,SVM,"rbf, C=0.1, gamma=0.01",0.623,1.0,0.303,0.465,0.303,1.0,0.587
+hepsi,SVM,"rbf, C=0.1, gamma=0.1",0.492,1.0,0.061,0.114,0.061,1.0,0.379
+hepsi,SVM,"rbf, C=1, gamma=scale",0.623,1.0,0.303,0.465,0.303,1.0,0.587
+hepsi,SVM,"rbf, C=1, gamma=0.01",0.607,0.909,0.303,0.455,0.294,0.964,0.573
+hepsi,SVM,"rbf, C=1, gamma=0.1",0.557,1.0,0.182,0.308,0.182,1.0,0.491
+hepsi,SVM,"rbf, C=10, gamma=scale",0.59,0.9,0.273,0.419,0.265,0.964,0.551
+hepsi,SVM,"rbf, C=10, gamma=0.01",0.639,0.824,0.424,0.56,0.389,0.893,0.627
+hepsi,SVM,"rbf, C=10, gamma=0.1",0.557,0.875,0.212,0.341,0.206,0.964,0.504
+hepsi,Karar ağacı,max_depth=3,0.623,1.0,0.303,0.465,0.303,1.0,0.587
+hepsi,Karar ağacı,max_depth=5,0.607,0.667,0.545,0.6,0.429,0.679,0.606
+hepsi,Karar ağacı,max_depth=7,0.656,0.7,0.636,0.667,0.5,0.679,0.655
+hepsi,Karar ağacı,max_depth=None,0.656,0.7,0.636,0.667,0.5,0.679,0.655
+hepsi,Random Forest,"n=100, max_depth=5",0.639,0.762,0.485,0.593,0.421,0.821,0.635
+hepsi,Random Forest,"n=100, max_depth=10",0.672,0.933,0.424,0.583,0.412,0.964,0.657
+hepsi,Random Forest,"n=100, max_depth=None",0.689,1.0,0.424,0.596,0.424,1.0,0.671
+hepsi,Random Forest,"n=300, max_depth=5",0.623,1.0,0.303,0.465,0.303,1.0,0.587
+hepsi,Random Forest,"n=300, max_depth=10",0.672,1.0,0.394,0.565,0.394,1.0,0.651
+hepsi,Random Forest,"n=300, max_depth=None",0.689,1.0,0.424,0.596,0.424,1.0,0.671

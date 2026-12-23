@@ -1,0 +1,5 @@
+grup,oznitelik_sayisi,ort_AUC_train,ort_AUC_val,en_iyi_AUC_val,train_val_farki
+renk,6,0.689,0.668,0.726,0.021
+yuzdelik,9,0.685,0.619,0.691,0.066
+hist,16,0.638,0.597,0.672,0.041
+doku,14,0.661,0.603,0.729,0.058

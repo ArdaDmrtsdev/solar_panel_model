@@ -1,0 +1,5 @@
+,Accuracy,Precision,Recall,F1,IoU,Clean Recall,Macro F1
+Test,0.736,0.952,0.662,0.781,0.641,0.918,0.724
+Validation,0.738,0.774,0.727,0.75,0.6,0.75,0.737
+Taban (test),0.712,0.712,1.0,0.832,0.712,0.0,0.416
+Taban (validation),0.541,0.541,1.0,0.702,0.541,0.0,0.351

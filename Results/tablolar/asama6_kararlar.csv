@@ -1,0 +1,7 @@
+karar,deger
+oznitelik_seti,sadece_renk
+model,SVM
+parametre,"rbf, C=10, gamma=0.01"
+validation_macro_f1,0.737
+validation_f1,0.75
+validation_clean_recall,0.75

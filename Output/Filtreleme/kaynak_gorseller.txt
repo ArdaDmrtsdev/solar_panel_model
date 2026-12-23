@@ -1,0 +1,4 @@
+Aşama 2 ile aynı tipik fotoğraflar (HSV_S ortalaması sınıf ortancasına en yakın)
+Temiz: IMG_20240705_082441.jpg
+Kirli: IMG_20240705_082712.jpg
+Seçilen filtre: Hicbiri (en iyi aday: Medyan_5, validation farkı: +0.007)

@@ -1,0 +1,2 @@
+Model,Accuracy,Precision,Recall,F1,IoU (Jaccard),Clean Recall,Macro F1
+Hepsine kirli de,0.712,0.712,1.0,0.832,0.712,0.0,0.416
